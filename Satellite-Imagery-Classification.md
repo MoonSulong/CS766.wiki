@@ -1,3 +1,5 @@
+_Sulong Zhou, Linhong Lyu {szhou78, llyu8}@wisc.edu_
+
 # Introduction
 In this project, we propose to apply a hybrid classification method to process the medium resolution satellite imagery for land cover and land use change(LUCC) study.  
 
