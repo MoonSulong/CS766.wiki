@@ -12,3 +12,12 @@ The interactions between the natural environment and human societies on earth ha
 
 3 classes                     =>         dense nn vs cnn  vs RF 
 
+
+model = tf.keras.models.Sequential([
+  tf.keras.layers.Conv1D(64, 1, activation=tf.nn.relu, input_shape=(1, 7)),
+  tf.keras.layers.Conv1D(64, 1, activation=tf.nn.relu),
+  tf.keras.layers.Dense(64, activation=tf.nn.relu),
+  tf.keras.layers.Dropout(0.2),
+  tf.keras.layers.Dense(N_CLASSES, activation=tf.nn.softmax)
+])
+
