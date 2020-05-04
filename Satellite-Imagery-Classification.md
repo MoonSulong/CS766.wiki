@@ -8,7 +8,8 @@ The interactions between the natural environment and human societies on earth ha
 
 # Results
 
-Winter vs Summer                      =>         histogram   vs  RF vs neural network 
+2 classes                     =>         histogram   vs  RF
+3 classes                     =>         dense nn vs cnn  vs RF 
 
 2 classes vs 3 classes vs 4 classes   =>         histogram   vs  RF vs neural network
 
